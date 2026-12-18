@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mehtanipun2077-hub.github.io/sky-dance-drone-light-shows-richmond-va/sitemap.xml
